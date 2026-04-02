@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "devspaces-logs": {
+      "command": "node",
+      "args": ["./mcp-devspaces-logs/dist/index.js"]
+    }
+  }
+}
